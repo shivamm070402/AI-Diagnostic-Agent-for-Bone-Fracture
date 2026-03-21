@@ -62,6 +62,6 @@ The easiest way to deploy your app is to use the Vercel Platform.
 Check out the Next.js deployment documentation for more details.
 
 📬 Contact
-Developed by Saurav
+Developed by Shivam Mohite
 
-📧 Email: sv695177@gmail.com 💼 LinkedIn: https://linkedin.com/in/saurav-rai-m-3a3861396
+📧 Email: shivammohite2020@gmail.com 💼 LinkedIn: www.linkedin.com/in/shivam-mohite-5389b6212
